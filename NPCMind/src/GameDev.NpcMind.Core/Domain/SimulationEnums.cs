@@ -1,0 +1,186 @@
+namespace GameDev.NpcMind.Core.Domain;
+
+public enum HumanTrait
+{
+    Aggression,
+    Empathy,
+    Rationality,
+    Impulsivity,
+    Trust,
+    Fearfulness,
+    Curiosity,
+    Dominance,
+    Duty,
+    Creativity,
+    Honesty,
+    Secrecy,
+    RiskTolerance,
+    Suspicion,
+    Charisma,
+    Discipline,
+    Resilience,
+    Jealousy,
+    Loyalty,
+    Envy,
+    NeedForControl,
+    StatusSensitivity,
+    Conformity,
+    Independence,
+    Compassion,
+    Narcissism,
+    Patience,
+    Superstition,
+    Materialism,
+    ViolenceInhibition,
+    MemoryFidelity,
+    SocialMasking,
+    Flexibility,
+    Warmth,
+    Competitiveness,
+    ShameProneness,
+    GuiltProneness,
+    Manipulativeness,
+    Traditionalism,
+    Cosmopolitanism
+}
+
+public enum MotiveType
+{
+    Survival,
+    Power,
+    Belonging,
+    Love,
+    Status,
+    Truth,
+    Revenge,
+    Protection,
+    Greed,
+    Freedom,
+    Meaning,
+    Security,
+    Recognition,
+    Control,
+    Curiosity,
+    Justice
+}
+
+public enum LifeEventKind
+{
+    Loss,
+    Betrayal,
+    Success,
+    Isolation,
+    PowerGain,
+    MoralInjury,
+    Poverty,
+    Windfall,
+    PublicHumiliation,
+    Abuse,
+    Rescue,
+    Promotion,
+    Exile,
+    Illness,
+    CaretakingBurden,
+    RomanticWound,
+    InheritanceConflict,
+    LegalThreat,
+    SpiritualCalling,
+    WartimeService
+}
+
+public enum SceneType
+{
+    Discovery,
+    Accusation,
+    SocialDinner,
+    Interrogation,
+    CrimeScene,
+    PrivateConfession,
+    Panic,
+    Mourning,
+    Negotiation,
+    PublicSpeech,
+    Search,
+    Ritual,
+    EscapeAttempt,
+    QuietObservation,
+    GroupDebate,
+    Aftermath
+}
+
+public enum IntentType
+{
+    Observe,
+    Investigate,
+    Comfort,
+    Deescalate,
+    Accuse,
+    HideEvidence,
+    ControlNarrative,
+    ProtectTarget,
+    Manipulate,
+    Confess,
+    Flee,
+    Bargain,
+    TestLoyalty,
+    Sabotage,
+    SeekAlliance,
+    Confront,
+    Gossip,
+    Submit,
+    Command,
+    Withdraw,
+    Scapegoat,
+    Misdirect,
+    EnforceOrder,
+    AppealToGroup
+}
+
+public enum ReactionType
+{
+    OpenWarmth,
+    GuardedCooperation,
+    Deflect,
+    CounterAccuse,
+    ManipulativeCharm,
+    DominantControl,
+    VulnerableDisclosure,
+    Panic,
+    Flight,
+    Threat,
+    SocialAppeal,
+    SilentWithdrawal,
+    StrategicCompliance,
+    CollectiveRally,
+    RitualizedOrder,
+    Bargaining,
+    ColdAssessment,
+    ProtectiveShielding
+}
+
+public enum DialogueTone
+{
+    Warm,
+    Neutral,
+    Clinical,
+    Formal,
+    Evasive,
+    Hostile,
+    Confessional,
+    Mystical,
+    Commanding,
+    Mocking,
+    Pleading,
+    Calm,
+    Bitter,
+    Persuasive
+}
+
+public enum StateBand
+{
+    Stable,
+    Compensating,
+    Cornered,
+    Disintegrating,
+    ArchetypeTakeover
+}
